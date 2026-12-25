@@ -1,0 +1,42 @@
+pre {
+  overflow: auto;
+  white-space: pre;
+  font:
+    14px/1.65 Consolas,
+    monospace;
+}
+.code,
+article > pre {
+  background: #1b1d34;
+  border-radius: 12px;
+  color: #ecedff;
+  padding: 14px;
+  margin: 10px 0;
+}
+.code button {
+  display: flex;
+  margin-left: auto;
+  font-size: 13px;
+  padding: 5px 10px;
+}
+.token.keyword,
+.token.boolean {
+  color: #d6a8ff;
+}
+.token.tag,
+.token.function,
+.token.class-name {
+  color: #77dbfb;
+}
+.token.string,
+.token.attr-value {
+  color: #c8ed8d;
+}
+.token.operator,
+.token.number,
+.token.attr-name {
+  color: #ffbc7d;
+}
+.token.comment {
+  color: #a9afcb;
+}

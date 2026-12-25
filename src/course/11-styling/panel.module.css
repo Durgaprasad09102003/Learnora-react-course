@@ -1,0 +1,5 @@
+.panel {
+  border: 2px dashed var(--brand);
+  padding: 1rem;
+  border-radius: 12px;
+}

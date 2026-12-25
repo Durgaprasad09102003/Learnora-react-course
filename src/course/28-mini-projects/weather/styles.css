@@ -1,0 +1,10 @@
+.mini-weather {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  overflow-wrap: anywhere;
+}
+.mini-weather > div {
+  width: 100%;
+}

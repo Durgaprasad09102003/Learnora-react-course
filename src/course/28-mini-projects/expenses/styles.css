@@ -1,0 +1,10 @@
+.mini-expenses {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  overflow-wrap: anywhere;
+}
+.mini-expenses > div {
+  width: 100%;
+}

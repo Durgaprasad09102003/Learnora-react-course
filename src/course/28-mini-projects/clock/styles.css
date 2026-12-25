@@ -1,0 +1,10 @@
+.mini-clock {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  overflow-wrap: anywhere;
+}
+.mini-clock > div {
+  width: 100%;
+}

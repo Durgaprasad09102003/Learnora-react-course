@@ -1,0 +1,10 @@
+.mini-password {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  overflow-wrap: anywhere;
+}
+.mini-password > div {
+  width: 100%;
+}

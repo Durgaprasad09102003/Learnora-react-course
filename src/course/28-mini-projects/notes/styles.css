@@ -1,0 +1,10 @@
+.mini-notes {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  overflow-wrap: anywhere;
+}
+.mini-notes > div {
+  width: 100%;
+}

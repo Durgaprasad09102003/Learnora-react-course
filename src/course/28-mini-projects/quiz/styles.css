@@ -1,0 +1,10 @@
+.mini-quiz {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  overflow-wrap: anywhere;
+}
+.mini-quiz > div {
+  width: 100%;
+}

@@ -1,0 +1,10 @@
+.mini-products {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  overflow-wrap: anywhere;
+}
+.mini-products > div {
+  width: 100%;
+}
